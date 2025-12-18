@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Shadowing Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>English Shadowing</h1>
+            <p class="subtitle">Listen, Repeat, and Master</p>
+        </header>
+
+        <section class="player-controls">
+            <audio id="audio-player" controls>
+                <source src="shadowing_practice.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+        <main class="script-container" id="script-box">
+            <!-- Script items will be injected here via JS -->
+            <div style="text-align: center; color: #94a3b8; padding: 20px;">Loading script...</div>
+        </main>
+
+        <div id="drop-zone" class="drop-zone hidden">
+            <div class="drop-content">
+                <p class="drop-title">Drop Files Here</p>
+                <p class="drop-desc">MP3 for audio &bull; JSON for script</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

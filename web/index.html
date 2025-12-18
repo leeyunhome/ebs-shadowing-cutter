@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EBS MP3 Script Player</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>EBS MP3 Player</h1>
+            <p id="now-playing">12월26일_덕분에낙제하게생겼네.mp3</p>
+        </header>
+
+        <!-- Audio Player -->
+        <div class="audio-player-container">
+            <audio id="audio-player" controls>
+                <source src="audio.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </div>
+
+        <!-- Script Display -->
+        <div id="script-container" class="script-container">
+            <!-- Script lines will be injected here by JS -->
+            <p class="placeholder">스크립트를 불러오는 중...</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

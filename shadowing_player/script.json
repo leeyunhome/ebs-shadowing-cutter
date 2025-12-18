@@ -1,0 +1,12 @@
+[
+    { "time": 0, "actor": "Info", "text": "🎵 전체 대화 듣기 (집중!)" },
+    { "time": 4, "actor": "Peter", "text": "Did you really believe that? I was just joking." },
+    { "time": 9, "actor": "Both", "text": "(Laughing)" },
+    { "time": 15, "actor": "Mayu", "text": "미션 정리할게요. '야, 너 왜 나한테 거짓말했어?'" },
+    { "time": 19, "actor": "Peter", "text": "Hey man, Why did you lie to me?" },
+    { "time": 24, "actor": "Mayu", "text": "'내가 시험 취소됐다고 했잖아.' (넌 ~라고 말했잖아 패턴)" },
+    { "time": 29, "actor": "Peter", "text": "You said the test was canceled." },
+    { "time": 36, "actor": "Mayu", "text": "(응용) '너 괜찮다고 했잖아.'" },
+    { "time": 39, "actor": "Peter", "text": "You said you were okay." },
+    { "time": 44, "actor": "Mayu", "text": "(응용) '너 그게 정답이라고 했잖아.'" }
+]
